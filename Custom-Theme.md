@@ -25,7 +25,8 @@ Change color:
 
 
 Change Font:
-    `--font: Verdana, Arial;`
+    `--font: Verdana, Arial;`  
+Information: https://www.w3schools.com/cssref/pr_font_font-family.php or https://developer.mozilla.org/en-US/docs/Web/CSS/font-family
 ***
 
 ***
