@@ -27,3 +27,23 @@ Change Font:
 ***
 
 ***
+
+# Edit :root none value
+
+_**None value for :root**_
+
+    /*color status*/
+    --color-current: ;
+    --color-completed: ;
+    --color-onhold: ;
+    --color-dropped: ;
+    --color-plantowatch: ;
+    /*color elements and typo*/
+    --color-scoreprogress: ;
+    --color-title: ;
+    --color-progress: ;
+    --color-type: ;
+    --color-number: ;
+    --color-airing-rewatching: ;
+    --color-icon-streaming: ;
+    --typo: ;
