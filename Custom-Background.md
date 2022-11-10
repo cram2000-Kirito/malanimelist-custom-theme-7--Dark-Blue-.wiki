@@ -19,3 +19,13 @@ _**None value for background-position**_
 ***
 
 ***
+# Default value background
+_**Default value body background**_
+
+
+    /*background*/
+    body.ownlist.anime{
+        background-color: dimgrey;
+        background-size: cover;
+        background-position: 90% top;
+    }
