@@ -25,7 +25,7 @@ Change color:
 
 
 Change Font:
-    `--typo: Verdana, Arial;`
+    `--font: Verdana, Arial;`
 ***
 
 ***
@@ -48,7 +48,7 @@ _**None value for :root**_
     --color-number: ;
     --color-airing-rewatching: ;
     --color-icon-streaming: ;
-    --typo: ;
+    --font: ;
 ***
 
 ***
@@ -73,4 +73,4 @@ _**Default value for :root**_
     --color-number: #fff;
     --color-airing-rewatching: #ff0;
     --color-icon-streaming: #4e83ff;
-    --typo: Verdana, Arial;
+    --font: Verdana, Arial;
