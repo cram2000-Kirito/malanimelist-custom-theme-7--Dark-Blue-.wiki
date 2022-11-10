@@ -51,7 +51,7 @@ _**None value for :root**_
 
 ***
 
-# Default value
+# Default value :root
 
 _**Default value for :root**_
 
