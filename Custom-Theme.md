@@ -6,11 +6,11 @@ _**Change only in root**_
 Color status of your animes:
 
 
-    --color-current: #2db038;
-    --color-completed: #26448f;
-    --color-onhold: #f1c83e;
-    --color-dropped: #a12f31;
-    --color-plantowatch: #c3c3c3;
+    --color-current: #2db038;              --> Current anime
+    --color-completed: #26448f;            --> Complet anime
+    --color-onhold: #f1c83e;               --> On Hold anime
+    --color-dropped: #a12f31;              --> Dropped anime
+    --color-plantowatch: #c3c3c3;          --> Plan to watch anime
 
 
 Change color: 
