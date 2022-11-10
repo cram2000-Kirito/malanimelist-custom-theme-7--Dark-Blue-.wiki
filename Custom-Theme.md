@@ -1,6 +1,6 @@
 Welcome to the malanimelist-custom-theme-7--Dark-Blue- wiki!
 
-# Custom
+# Custom :root
 _**Change only in root**_
 
 Color status of your animes:
